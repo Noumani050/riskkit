@@ -1,0 +1,19 @@
+{
+  "name": "@noumani050/riskkit",
+  "version": "0.1.0",
+  "description": "Dependency-free TypeScript primitives for trade risk, FX pip values and performance analysis",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run build && npm test"
+  },
+  "devDependencies": { "typescript": "5.9.3" },
+  "repository": { "type": "git", "url": "https://github.com/Noumani050/riskkit.git" },
+  "keywords": ["risk", "position-sizing", "forex", "drawdown", "finance", "typescript"]
+}
